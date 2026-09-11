@@ -32,7 +32,7 @@ FlowCast is designed with a highly modular architecture, allowing each step to b
 
 # How to Run Locally
 
-## Clone the repository**
+## Clone the repository
 ```bash
 git clone [https://github.com/malaysinghchouhan/flowcast.git](https://github.com/malaysinghchouhan/flowcast.git)
 cd flowcast
