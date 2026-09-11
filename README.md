@@ -34,7 +34,7 @@ FlowCast is designed with a highly modular architecture, allowing each step to b
 
 ## Clone the repository
 ```bash
-git clone [https://github.com/malaysinghchouhan/flowcast.git](https://github.com/malaysinghchouhan/flowcast.git)
+git clone https://github.com/malaysinghchouhan/flowcast.git
 cd flowcast
 ```
 
